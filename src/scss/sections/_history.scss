@@ -1,0 +1,13 @@
+.o-history, .o-team {
+  display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 140px); align-items: start;
+  border-top: 1px solid var(--line);
+  p + p { margin-top: 1em; }
+  p:not(.a-label) { max-width: 52ch; color: #333; }
+  @media (max-width: 1023px) { grid-template-columns: 1fr; }
+}
+.o-history__year, .o-team__stat {
+  position: sticky; top: 120px;
+  font-size: clamp(5rem, 17vw, 17rem); font-weight: 800; line-height: 0.85; letter-spacing: -0.06em; font-variant-numeric: tabular-nums;
+  @media (max-width: 1023px) { position: static; }
+}
+.o-team__stat { display: grid; gap: 1.5rem; .a-label { letter-spacing: 0.12em; } }

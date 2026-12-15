@@ -1,0 +1,24 @@
+@use 'tokens';
+@use 'base';
+@use 'sections/loader';
+@use 'sections/header';
+@use 'sections/hero';
+@use 'sections/statement';
+@use 'sections/work';
+@use 'sections/areas';
+@use 'sections/why';
+@use 'sections/history';
+@use 'sections/quote';
+@use 'sections/ticker';
+@use 'sections/contact';
+@use 'sections/footer';
+
+// Reduced motion: final states, no movement.
+@media (prefers-reduced-motion: reduce) {
+  .o-loader { display: none; }
+  .o-ticker__track { animation: none; }
+  .u-word, .o-statement__text .u-word, blockquote p .u-word { opacity: 1 !important; }
+  .m-project__card { rotate: 0deg; }
+  .m-project__card img { --b: 1; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}

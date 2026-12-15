@@ -1,0 +1,6 @@
+.o-ticker {
+  overflow: hidden; padding: 28px 0; background: var(--accent); color: var(--ink);
+  &__track { display: flex; width: max-content; animation: ticker 40s linear infinite; }
+  span { font-size: clamp(1.5rem, 3.4vw, 3rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.02em; white-space: nowrap; }
+}
+@keyframes ticker { to { transform: translateX(-50%); } }

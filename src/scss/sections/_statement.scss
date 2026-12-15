@@ -1,0 +1,4 @@
+.o-statement {
+  &__text { margin-top: 1.5rem; max-width: 22ch; font-size: var(--fs-statement); font-weight: 600; line-height: 1.08; letter-spacing: -0.025em; }
+  &__text .u-word { opacity: 0.14; }
+}

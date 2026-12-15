@@ -1,0 +1,15 @@
+.o-footer {
+  display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 2rem;
+  padding: 64px var(--gutter) 0; overflow: hidden;
+  background: var(--ink); color: rgba(242, 242, 238, 0.7);
+  font-size: 0.95rem; font-style: normal;
+  address { font-style: normal; }
+  a:hover { color: var(--accent); }
+  &__word {
+    grid-column: 1 / -1; margin-top: 3rem; color: var(--paper);
+    font-size: clamp(4rem, 19.5vw, 24rem); font-weight: 800; line-height: 0.75; letter-spacing: -0.06em; text-align: center;
+    translate: 0 8%;
+  }
+  @media (max-width: 1023px) { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 559px) { grid-template-columns: 1fr; }
+}

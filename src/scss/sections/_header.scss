@@ -1,0 +1,21 @@
+.o-header {
+  position: fixed; inset: 0 0 auto; z-index: 50;
+  display: flex; align-items: center; gap: 2rem;
+  padding: 22px var(--gutter);
+  color: #fff; mix-blend-mode: difference; // reads on paper and ink alike
+  transition: translate 0.6s var(--ease);
+  &.is-hidden { translate: 0 -110%; }
+  &__logo img { width: clamp(120px, 11vw, 160px); height: auto; filter: invert(1); }
+  &__nav {
+    display: flex; gap: 1.75rem; margin-left: auto;
+    font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: 0.12em; text-transform: uppercase;
+    a { position: relative; }
+    a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.5s var(--ease); }
+    a:hover::after { transform: scaleX(1); transform-origin: left; }
+  }
+  .a-pill:hover { background: #fff; border-color: #fff; color: #000; } // difference blend: accent would invert
+  @media (max-width: 767px) {
+    &__nav { display: none; }
+    .a-pill { margin-left: auto; }
+  }
+}

@@ -1,0 +1,24 @@
+// Design tokens: the only place colours, fonts and easings live.
+:root {
+  --paper: #f2f2ee;
+  --ink: #161717;
+  --grey: #888888;
+  --line: #e4e4e4;
+  --accent: #ffb21e; // lamp
+
+  --font-display: 'Montserrat', Arial, Helvetica, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --gutter: clamp(20px, 3.5vw, 64px);
+  --section-y: clamp(96px, 14vw, 220px);
+
+  --fs-hero: clamp(3.5rem, 13vw, 14rem);
+  --fs-h2: clamp(2.25rem, 5.6vw, 5.5rem);
+  --fs-h3: clamp(1.6rem, 3vw, 2.75rem);
+  --fs-statement: clamp(1.9rem, 4.6vw, 4.6rem);
+  --fs-body: clamp(1rem, 0.35vw + 0.9rem, 1.2rem);
+  --fs-label: 0.75rem;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); // expo.out
+  --dur: 0.9s;
+}
