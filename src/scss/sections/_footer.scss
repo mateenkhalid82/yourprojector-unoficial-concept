@@ -7,8 +7,8 @@
   a:hover { color: var(--accent); }
   &__word {
     grid-column: 1 / -1; margin-top: 3rem; color: var(--paper);
-    font-size: clamp(4rem, 19.5vw, 24rem); font-weight: 800; line-height: 0.75; letter-spacing: -0.06em; text-align: center;
-    translate: 0 8%;
+    font-size: clamp(4rem, 19.5vw, 24rem); font-weight: 800; line-height: 1; letter-spacing: -0.06em; text-align: center;
+    padding-bottom: 0.08em; // room for the "j" descender so the whole word shows
   }
   @media (max-width: 1023px) { grid-template-columns: 1fr 1fr; }
   @media (max-width: 559px) { grid-template-columns: 1fr; }
